@@ -1,0 +1,10 @@
+[project]
+name = "jj-trading-ea"
+version = "0.1.0"
+description = "Risk-controlled institutional-style trading research platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+

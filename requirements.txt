@@ -1,0 +1,3 @@
+# Phase 1 intentionally has no broker or strategy dependencies.
+# Add pinned dependencies only when a later phase has a verified need.
+
